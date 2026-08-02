@@ -1,0 +1,18 @@
+# --- Core deep-learning stack ---
+torch>=2.1
+numpy<2
+pillow
+safetensors
+
+# --- Transformers / acceleration (for SigLIP vision + SmolVLM2 tokenizer) ---
+transformers>=4.46
+accelerate
+
+# --- Quantized VLM (Qwen2.5-VL GGUF) ---
+llama-cpp-python>=0.3.0
+
+# --- lerobot (reference SmolVLA source; we run a custom offline impl) ---
+lerobot
+
+# --- UI ---
+gradio>=4.0
